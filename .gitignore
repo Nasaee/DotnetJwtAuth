@@ -1,0 +1,29 @@
+.DS_Store
+.vscode/
+.idea/
+
+####################################
+# Build results
+####################################
+**/obj/
+**/bin/
+[Bb]in/
+[Oo]bj/
+/DotnetJwtAuth/obj/Debug/
+
+####################################
+# Visual Studio / Rider / VS Code
+####################################
+.vs/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+####################################
+# Rider / ReSharper
+####################################
+*.DotSettings.user
+_ReSharper*/
+.idea/
